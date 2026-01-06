@@ -1,0 +1,45 @@
+{
+	"version": "2.0.0",
+	"tasks": [
+		{
+			"label": "Run FastAPI backend",
+			"type": "shell",
+			"command": "cd \"c:/Users/ASUS/Desktop/What IF/backend/app\"; & \"../../.venv/Scripts/python.exe\" -m uvicorn main:app --reload"
+		},
+		{
+			"label": "Run FastAPI backend (no cd)",
+			"type": "shell",
+			"command": "& \"backend/.venv/Scripts/python.exe\" -m uvicorn app.main:app --reload"
+		},
+		{
+			"label": "Run FastAPI backend (workspace root)",
+			"type": "shell",
+			"command": "& \".venv/Scripts/python.exe\" -m uvicorn app.main:app --reload",
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI backend (fixed imports)",
+			"type": "shell",
+			"command": "& \"C:/Users/ASUS/Desktop/What IF/.venv/Scripts/python.exe\" -m uvicorn app.main:app --reload",
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI backend (quoted path)",
+			"type": "shell",
+			"command": "& 'C:/Users/ASUS/Desktop/What IF/.venv/Scripts/python.exe' -m uvicorn app.main:app --reload",
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI backend from app dir",
+			"type": "shell",
+			"command": "cd backend/app; & \"../../.venv/Scripts/python.exe\" -m uvicorn main:app --reload",
+			"group": "build"
+		},
+		{
+			"label": "Run FastAPI backend (relative imports)",
+			"type": "shell",
+			"command": "cd backend/app; & \"../../.venv/Scripts/python.exe\" -m uvicorn main:app --reload",
+			"group": "build"
+		}
+	]
+}
